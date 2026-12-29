@@ -1,8 +1,12 @@
 # geo-visibility-tracker
 
-[![ci](https://github.com/SametAtas/geo-visibility-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/SametAtas/geo-visibility-tracker/actions/workflows/ci.yml)
+Measures how often AI assistants like ChatGPT, Gemini, and StepFun mention a brand, with 95% intervals and significance tests.
 
-This project measures how a brand shows up in AI answers, and says how sure that measurement is. I built it around the work an SEO/GEO agency does every week:
+![Three engines compared](docs/compare_engines.png)
+
+The comparison page from a real run is [on GitHub Pages](https://sametatas.github.io/geo-visibility-tracker/compare_engines_ecommerce_tw.html).
+
+I built it around the work an SEO/GEO agency does every week:
 - check whether AI assistants recommend a client;
 - audit the client's WordPress content for the signals AI answers favour;
 - automate both in n8n.
@@ -21,9 +25,7 @@ Ask an AI the same question twice and you get different answers. A tool that che
 - **The big three were named everywhere:** momo, 蝦皮 and PChome.
 - **None of the answers linked to a source**, so citations need a search-grounded engine.
 
-The 90 raw answers are in the repo, and the comparison page [opens in the browser](https://htmlpreview.github.io/?https://github.com/SametAtas/geo-visibility-tracker/blob/main/docs/compare_engines_ecommerce_tw.html).
-
-![Three engines compared](docs/compare_engines.png)
+The 90 raw answers are in the repo.
 
 ## What's inside
 

@@ -12,7 +12,7 @@
 - Each API call contained only the question: no system prompt, default temperature. That gave 90 answers, with no errors and no empty answers.
 
 The raw answers are in the three `answers_2026-10-09_*.jsonl` files. There are two pages:
-- the engine comparison: [compare_engines_ecommerce_tw.html](../../docs/compare_engines_ecommerce_tw.html) ([open in the browser](https://htmlpreview.github.io/?https://github.com/SametAtas/geo-visibility-tracker/blob/main/docs/compare_engines_ecommerce_tw.html));
+- the engine comparison: [compare_engines_ecommerce_tw.html](../../docs/compare_engines_ecommerce_tw.html) ([open in the browser](https://sametatas.github.io/geo-visibility-tracker/compare_engines_ecommerce_tw.html));
 - the single-engine report for StepFun: [report_ecommerce_tw.html](../../docs/report_ecommerce_tw.html).
 
 ## Results
